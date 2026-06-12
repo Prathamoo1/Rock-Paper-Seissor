@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Seissor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div class="head">
+            <button class="mode but">Start</button>
+            <p class="heading">Rock-Paper-Seissor</p>
+            <button class="reset but"><i class="fa-solid fa-arrow-rotate-left"
+                    style="color: rgb(42, 50, 75);"></i></button>
+        </div>
+    </header>
+
+    <mainbody>
+        <div class="bob">
+            <div class="body">
+                <div class="you common">
+                    <div class="upper">
+                        <P>You</P>
+                        <!-- <i class="fa-solid fa-user icon"></i> -->
+                        <spane class="score-y score">0</spane>
+                    </div>
+                    <div class="midd">
+                        <div class="select">
+                            <i class="fa-solid fa-user icon" id="yicon"></i>
+                        </div>
+                    </div>
+                    <div class="lower">
+                        <button class="choice but"><i class="fa-solid fa-hand-back-fist fa-rotate-90"
+                                style="color: rgb(42, 50, 75);" id="a1"></i>
+                        </button>
+                        <button class=" choice but"><i class="fa-solid fa-hand" style="color: rgb(42, 50, 75);"
+                                id="a2"></i>
+                        </button>
+                        <button class="choice but"><i class="fa-solid fa-hand-scissors" style="color: rgb(42, 50, 75);"
+                                id="a3"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="comp common">
+                    <div class="upper">
+                        <P>Computer</P>
+                        <!-- <i class="fa-solid fa-computer icon"></i> -->
+                        <spane class="score-c score">0</spane>
+                    </div>
+                    <div class="midd">
+                        <div class="select">
+                            <i class="fa-solid fa-computer icon" id="cicon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="result">
+                <span>Result!!</span>
+            </div>
+        </div>
+    </mainbody>
+
+    <script src="logic.js"></script>
+</body>
+
+</html>
